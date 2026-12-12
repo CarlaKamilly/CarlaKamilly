@@ -1,16 +1,29 @@
-## Hi there 👋
+Olá! Eu sou a Carla Kamilly!
 
-<!--
-**CarlaKamilly/CarlaKamilly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Desenvolvimento Front-End pelo Programa Trilhas.
 
-Here are some ideas to get you started:
+Atualmente, estou aprendendo e desenvolvendo minhas habilidades na área de programação, explorando a criação de páginas e aplicações web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tecnologias
+- HTML
+- CSS
+- JavaScript
+
+Projetos
+
+Alguns projetos que desenvolvi durante minha jornada de aprendizagem:
+
+- Doce Encanto: projeto de site para uma confeitaria fictícia.
+- Questão de Heróis: quiz interativo inspirado no universo Marvel.
+- Formulário de Cadastro: projeto desenvolvido em equipe durante o Desafio 2 do Programa Trilhas.
+
+Meu portfólio
+
+Confira meus projetos e minha trajetória:
+
+"Meu Portfólio" (https://carlakamilly.github.io/meu-portfolio/)
+
+
+
+A. P. J. Abdul Kalam
+“Aprender gera criatividade, a criatividade leva ao pensamento e o pensamento proporciona conhecimento."
