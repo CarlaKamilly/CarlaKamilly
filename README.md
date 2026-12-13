@@ -13,8 +13,11 @@ Minha jornada na programação está sendo construída por meio do Programa Tril
 Conhecimentos técnicos
 
 -Estruturação de páginas web com HTML.
+
 -Estilização e organização visual com CSS.
+
 -Lógica de programação e interatividade com JavaScript.
+
 -Desenvolvimento de projetos Front-End.
 
 Tecnologias
@@ -22,7 +25,9 @@ Tecnologias
 Atualmente, estudo e pratico:
 
 -HTML5
+
 -CSS3
+
 -JavaScript
 
 Tenho interesse em continuar aprendendo novas tecnologias e aprimorando minhas habilidades em desenvolvimento web.
@@ -38,3 +43,6 @@ Questão de Heróis: quiz interativo inspirado no universo Marvel, desenvolvido 
 Formulário de Cadastro: projeto desenvolvido em equipe durante o Desafio 2 do Programa Trilhas, com validações utilizando JavaScript.
 
 Onde me encontrar
+
+Meu Portfólio:
+https://carlakamilly.github.io/meu-portfolio/
