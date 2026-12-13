@@ -20,6 +20,7 @@ Conhecimentos técnicos
 
 -Desenvolvimento de projetos Front-End.
 
+
 Tecnologias
 
 Atualmente, estudo e pratico:
@@ -44,5 +45,12 @@ Formulário de Cadastro: projeto desenvolvido em equipe durante o Desafio 2 do P
 
 Onde me encontrar
 
-Meu Portfólio:
-https://carlakamilly.github.io/meu-portfolio/
+[Meu Portfólio](https://carlakamilly.github.io/meu-portfolio/)
+
+[LinkedIn](https://www.linkedin.com/in/kamilly-undefined-62b510443/)
+
+[GitHub](https://github.com/CarlaKamilly)
+
+"AS RAÍZES DO ESTUDO SÃO AMARGAS, MAS SEUS FRUTOS SÃO DOCES."
+
+- Aristóteles
